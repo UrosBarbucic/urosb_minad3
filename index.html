@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Turistička agencija SOKO</title>
+ 
+<style>
+body{
+    background-color:#f5f1dc;
+    font-family:Arial, sans-serif;
+}
+ 
+h1{
+    text-align:center;
+    color:#0077b6;
+    font-size:50px;
+}
+ 
+
+ol a{
+    text-decoration:none;
+    color:black;
+}
+ 
+ol{
+    font-size:20px;
+	
+}
+ 
+.destinacija{
+    margin-top:50px;
+    margin-bottom:20px;
+    color:#cc0000;
+    font-size:28px;
+}
+ 
+
+.slika-kontejner{
+    position:relative;
+    width:600px;
+    margin-bottom:60px;
+}
+ 
+
+.slika{
+    width:100%;
+    display:block;
+}
+ 
+
+.oznaka{
+    position:absolute;
+    bottom:10px;
+    right:10px;
+    background-color:red;
+    color:white;
+    padding:10px 15px;
+    font-size:18px;
+    font-weight:bold;
+    text-align:center;
+}
+.centriranje{ 
+margin:auto;
+width:30%;
+}
+</style>
+ 
+</head>
+ 
+<body>
+
+<h1>Turistička agencija<br>SOKO</h1>
+
+<ol style="list-style-type:none">
+
+    <li><a href="#london">London</a></li>
+    <li><a href="#pariz">Pariz</a></li>
+    <li><a href="#madrid">Madrid</a></li>
+	<li><a href="galerija.html">Galerija destinacija</a></li>
+	<li><a href="galerija.html#london">Galerija london</a></li>
+	<li><a href="galerija.html#pariz">Galerija pariz</a></li>
+	<li><a href="galerija.html#madrid">Galerija madrid</a></li>
+</ol>
+
+ <div class="centriranje">
+<h2 id="london" class="destinacija">Destinacija: London</h2>
+<div class="slika-kontejner">
+    <img src="img/london.jpg" class="slika">
+    <div class="oznaka">London</div>
+</div>
+ 
+<h2 id="pariz" class="destinacija">Destinacija: Pariz</h2>
+<div class="slika-kontejner">
+    <img src="img/paris.jpg" class="slika">
+    <div class="oznaka">Pariz</div>
+</div>
+ 
+<h2 id="madrid" class="destinacija">Destinacija: Madrid</h2>
+<div class="slika-kontejner">
+    <img src="img/madrid.jpg" class="slika">
+    <div class="oznaka">Madrid</div>
+</div>
+</div>
+</body>
+</html>
